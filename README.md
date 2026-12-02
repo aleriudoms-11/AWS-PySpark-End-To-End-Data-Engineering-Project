@@ -19,12 +19,13 @@ The architecture connects five core cloud processing phases:
 
 ## Key Technologies & AWS Services
 
-•	Amazon Simple Storage Service (S3): Serves as the primary data lake storage, structured into staging, data warehouse, and query result layers.
-•	AWS Identity and Access Management (IAM): Provides fine-grained access control, least-privilege user access, and service execution roles.
-•	AWS Glue 4.0 (PySpark Engine): Orchestrates serverless distributed Data Extract, Transform, Load (ETL) processing using PySpark on managed Apache Spark clusters.
-•	AWS Glue Data Catalog & Crawlers: Automatically inspects S3 data partitions, infers schemas, and maintains unified database catalog tables.
-•	Amazon Athena: Runs serverless, interactive SQL queries directly against Parquet datasets in S3 without infrastructure provisioning.
-•	Amazon QuickSight: Connects directly to Athena query layers to deliver enterprise business intelligence and data visualization dashboards.
+-	Amazon Simple Storage Service (S3): Serves as the primary data lake storage, structured into staging, data warehouse, and query result layers.
+-	AWS Identity and Access Management (IAM): Provides fine-grained access control, least-privilege user access, and service execution roles.
+-	AWS Glue 4.0 (PySpark Engine): Orchestrates serverless distributed Data Extract, Transform, Load (ETL) processing using PySpark on managed Apache Spark clusters.
+-	AWS Glue Data Catalog & Crawlers: Automatically inspects S3 data partitions, infers schemas, and maintains unified database catalog tables.
+-	Amazon Athena: Runs serverless, interactive SQL queries directly against Parquet datasets in S3 without infrastructure provisioning.
+-	Amazon QuickSight: Connects directly to Athena query layers to deliver enterprise business intelligence and data visualization dashboards.
+
 2. Dataset Architecture & Pre-processing
 The underlying data foundation originates from the Spotify 2023 dataset. The original raw dataset comprises five separate CSV files detailing albums, artists, track metrics, track popularity, and audio feature attributes such as danceability, energy, loudness, mode, speechiness, liveness, and valence.
 
