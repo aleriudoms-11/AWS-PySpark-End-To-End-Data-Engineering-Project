@@ -28,7 +28,7 @@ The architecture connects five core cloud processing phases:
 2. Dataset Architecture & Pre-processing
 The underlying data foundation originates from the Spotify 2023 dataset. The original raw dataset comprises five separate CSV files detailing albums, artists, track metrics, track popularity, and audio feature attributes such as danceability, energy, loudness, mode, speechiness, liveness, and valence.
 
-Here’s the link to the raw datasets.csv  xxxxxxxxxxxxxxxx
+Here’s the link to the raw datasets.csv  [Sample Data]([./path/to/file](https://github.com/aleriudoms-11/Sales-Analytics-Dashboard-on-Power-BI/blob/main/ac-sample-data.xlsx))
 
 To optimize pipeline execution and maintain clean relational boundaries, the raw sources undergo initial pre-processing to consolidate overlapping dimensions into three clean relational files before ingestion into the cloud staging layer:
 
