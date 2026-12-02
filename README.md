@@ -54,12 +54,12 @@ Following cloud data architecture best practices, administrative activities are 
 ![Mona]( https://github.com/aleriudoms-11/AWS-PySpark-End-To-End-Data-Engineering-Project/blob/main/Images/4image.png)
 
 
-a)	Let’s start by creating an AWS account @ https://aws.amazon.com/
-b)	Once the account is created, you will see the following screen, click on the bottom centre: “Done: go to the AWS Management Console”
+- Let’s start by creating an AWS account @ https://aws.amazon.com/
+- Once the account is created, you will see the following screen, click on the bottom centre: “Done: go to the AWS Management Console”
 
 ![Mona]( https://github.com/aleriudoms-11/AWS-PySpark-End-To-End-Data-Engineering-Project/blob/main/Images/5image.png)
 
-c)	Open the AI assistant within AWS and ask the steps to create an IAM user. Follow the steps:
+- Open the AI assistant within AWS and ask the steps to create an IAM user. Follow the steps:
 
 ![Mona]( https://github.com/aleriudoms-11/AWS-PySpark-End-To-End-Data-Engineering-Project/blob/main/Images/6image.png)
 
@@ -70,10 +70,10 @@ c)	Open the AI assistant within AWS and ask the steps to create an IAM user. Fol
 
 A dedicated IAM user named is created for daily operations with console login privileges and assigned explicit permissions covering required AWS services:
 
-•	AmazonS3FullAccess: Enables creating buckets and managing object ingestion.
-•	AWSGlueConsoleFullAccess: Grants full management access to Glue Visual ETL jobs and Crawlers.
-•	AmazonAthenaFullAccess: Allows running SQL queries and managing query workgroups.
-•	AmazonQuickSightAthenaAccess: Authorizes QuickSight to read Athena data catalogs.
+-	AmazonS3FullAccess: Enables creating buckets and managing object ingestion.
+-	AWSGlueConsoleFullAccess: Grants full management access to Glue Visual ETL jobs and Crawlers.
+-	AmazonAthenaFullAccess: Allows running SQL queries and managing query workgroups.
+-	AmazonQuickSightAthenaAccess: Authorizes QuickSight to read Athena data catalogs.
 
 
 To validate least-privilege security enforcement during setup, navigating to unauthorized services (such as AWS CloudWatch) produces an explicit Access Denied error, confirming that administrative root boundaries remain protected.
@@ -128,8 +128,8 @@ Now our data has been successfully uploaded to the Staging folder:
 
 AWS Glue requires an assumed service role to interact with S3 storage objects during Spark job execution. An IAM role named glue_access_s3 is configured under the IAM Role management console:
 
-•	Trusted Entity: AWS Service (glue.amazonaws.com).
-•	Attached Permission Policy: AmazonS3FullAccess.
+-	Trusted Entity: AWS Service (glue.amazonaws.com).
+-	Attached Permission Policy: AmazonS3FullAccess.
 
 This service role grants the serverless Glue Spark nodes the necessary authorization to read raw data from the staging bucket and write Parquet partitions into the target data warehouse destination bucket.
 
@@ -138,7 +138,7 @@ This service role grants the serverless Glue Spark nodes the necessary authoriza
 ![Mona]( https://github.com/aleriudoms-11/AWS-PySpark-End-To-End-Data-Engineering-Project/blob/main/Images/21image.png)
 
 5. ETL Pipeline & PySpark Script (AWS Glue 4.0)
-6. 
+ 
 The core data processing pipeline is built using AWS Glue 4.0 Visual ETL, which automatically compiles visual node logic into executable PySpark code running on managed Apache Spark.
 Pipeline Logic & Node Mapping
 
@@ -284,8 +284,11 @@ Athena Setup & Configuration:
 1.	Query Result Storage: Athena requires a designated S3 bucket to output query results. The bucket s3://athena-output-spotify-project/ is created and assigned under Athena Workgroup Settings.
 2.	Database Context: Connects to the Spotify Glue Data Catalog database.
 3.	Table Binding: Binds directly to the catalogued data_warehouse table.
+
 Sample Analytical SQL Queries
+
 Once connected, data engineers and analysts can run ad-hoc ANSI SQL queries directly against the data warehouse layer:
+
 In Athena, go to LAUNCH QUERY EDITOR
 
 ![Mona]( https://github.com/aleriudoms-11/AWS-PySpark-End-To-End-Data-Engineering-Project/blob/main/Images/60image.png)
@@ -342,9 +345,9 @@ AWS QuickSight provides serverless business intelligence visual analytics connec
 11. 
 This AWS Spotify data engineering project demonstrates core cloud data platform design patterns used across enterprise data engineering teams:
 
-•	Storage Cost Optimization: Transforming raw CSV inputs into Snappy-compressed Parquet reduced storage footprint significantly while boosting query speed.
-•	Serverless Analytics: Leveraging AWS Glue, Athena, and QuickSight eliminates server provisioning and infrastructure management overhead.
-•	Data Catalog Standardization: Using AWS Glue Crawlers automates schema discovery and keeps metadata synchronized with underlying S3 data changes.
+-	Storage Cost Optimization: Transforming raw CSV inputs into Snappy-compressed Parquet reduced storage footprint significantly while boosting query speed.
+-	Serverless Analytics: Leveraging AWS Glue, Athena, and QuickSight eliminates server provisioning and infrastructure management overhead.
+-	Data Catalog Standardization: Using AWS Glue Crawlers automates schema discovery and keeps metadata synchronized with underlying S3 data changes.
 
 By publishing this structured implementation guide and codebase to GitHub, data engineers can demonstrate hands-on expertise with cloud storage topology, PySpark ETL development, IAM access governance, serverless querying, and end-to-end cloud data pipeline orchestration.
 
