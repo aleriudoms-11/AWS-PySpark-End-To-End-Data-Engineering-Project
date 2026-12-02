@@ -342,7 +342,7 @@ Execution results are written to s3://athena-output-spotify-project/, demonstrat
 AWS QuickSight provides serverless business intelligence visual analytics connected directly to the Athena query layer. This is a paid service so I am going to stop here! 
 
 10. Key Engineering Takeaways & Repository Setup
-11. 
+
 This AWS Spotify data engineering project demonstrates core cloud data platform design patterns used across enterprise data engineering teams:
 
 -	Storage Cost Optimization: Transforming raw CSV inputs into Snappy-compressed Parquet reduced storage footprint significantly while boosting query speed.
