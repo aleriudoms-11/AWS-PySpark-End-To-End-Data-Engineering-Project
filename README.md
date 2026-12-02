@@ -28,7 +28,7 @@ The architecture connects five core cloud processing phases:
 2. Dataset Architecture & Pre-processing
 The underlying data foundation originates from the Spotify 2023 dataset. The original raw dataset comprises five separate CSV files detailing albums, artists, track metrics, track popularity, and audio feature attributes such as danceability, energy, loudness, mode, speechiness, liveness, and valence.
 
-Here’s the link to the raw datasets.csv  https://drive.google.com/file/d/13FJEwv__s2tCEdJQOwgm5q2JSS1MDlox/view?usp=sharing
+**Here’s the link to the raw datasets.csv** --> https://drive.google.com/file/d/13FJEwv__s2tCEdJQOwgm5q2JSS1MDlox/view?usp=sharing
 
 To optimize pipeline execution and maintain clean relational boundaries, the raw sources undergo initial pre-processing to consolidate overlapping dimensions into three clean relational files before ingestion into the cloud staging layer:
 
@@ -36,7 +36,7 @@ To optimize pipeline execution and maintain clean relational boundaries, the raw
 2.	artists.csv: Captures artist metadata including unique artist identifiers, artist names, total follower counts, and music genres.
 3.	tracks.csv: Stores track-level metric details including unique track identifiers, track names, and popularity scores.
 
-Here’s the link to the 3 x processed datasets.csv  xxxxxxxxxxxxxxxx
+**Here’s the link to the 3 x processed datasets.csv** --> https://drive.google.com/file/d/1_MJGkDuBYUWVVjS5s4DIDfTjO8yIbFsr/view?usp=sharing
 
 Data Model & Attribute Mapping
 
